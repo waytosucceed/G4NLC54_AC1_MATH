@@ -1,0 +1,32 @@
+[
+  {
+    "questionNo": "Q1",
+    "question": "3 bottles of 1 L each = ? L",
+    "options": ["1 L", "2 L", "3 L", "4 L"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q2",
+    "question": "Which is correct?",
+    "options": ["1 L = 100 mL", "1 L = 1000 mL", "1 L = 10mL", "1 L = 10000 mL"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q3",
+    "question": "A bottle holds 6.5 L. How many mL is this?",
+    "options": ["650 mL", "6500 mL", "65000 mL", "65 mL"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q4",
+    "question": "How many litres is this?<br><img width='40%' src='./question/1.png'>",
+    "options": ["80 L", "0.8 L", "8 L", "800 L"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q5",
+    "question": "How many mL is this?<br><img width='40%' src='./question/2.png'>",
+    "options": ["2.5 mL", "250 mL", "2500 mL", "25000 mL"],
+    "correct": 2
+  }
+]
